@@ -1,3 +1,6 @@
 [submodule "draw_UMLs"]
 	path = draw_UMLs
 	url = https://github.com/huynhtritai96/draw_UMLs
+[submodule "DesignPatternCpp"]
+	path = DesignPatternCpp
+	url = https://github.com/huynhtritai96/DesignPatternCpp

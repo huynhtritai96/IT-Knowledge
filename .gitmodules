@@ -4,3 +4,6 @@
 [submodule "DesignPatternCpp"]
 	path = DesignPatternCpp
 	url = https://github.com/huynhtritai96/DesignPatternCpp
+[submodule "setup_environment"]
+	path = setup_environment
+	url = https://github.com/huynhtritai96/setup_environment
